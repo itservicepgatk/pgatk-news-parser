@@ -1,5 +1,21 @@
 [
   {
+    "id": "13485",
+    "title": "Не хмурьтесь😉Позитивной недели, друзья🤗",
+    "summary": "Не хмурьтесь😉Позитивной недели, друзья🤗",
+    "content_html": "<b>Не хмурьтесь<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9889.png')\"><b>😉</b></i>Позитивной недели, друзья<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA497.png')\"><b>🤗</b></i></b>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13485_0.webp",
+    "date": "07.12.2026",
+    "category": [
+      "Новости"
+    ],
+    "link": "https://t.me/pgatkk/13485",
+    "hasVideo": false,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13485_0.webp"
+    ]
+  },
+  {
     "id": "13484",
     "title": "❤️ #ПГАТККЛЕЩЕВА поздравляет с Международным днём волонтёра!",
     "summary": "Спасибо всем, кто по зову сердца творит добро, помогает нуждающимся и делает наш мир лучше!\n\nПусть ваши добрые дела вдохновляют окружающих, а энергия, отзывчивость и желание помогать никогда не угасают!\n\n🫶 Делать добро — значит менять мир к лучшему!",
@@ -264,25 +280,6 @@
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13424_2.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13424_3.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13424_4.webp"
-    ]
-  },
-  {
-    "id": "13420",
-    "title": "В ожидании рождественских чудес",
-    "summary": "Участники волонтерского проекта при храме Рождества Пресвятой Богородицы (ул. Панковой, 6) призывают пинчан стать волшебниками и совершить маленькое чудо для воспитанников Молотковичской вспомогательной школы-интерната.\nКак рассказала руководитель волонтерского проекта «Под омофором Богородицы» Елена Михайлюк, в лавке храма Рождества Пресвятой Богородицы каждый желающий может взять себе письмо и сделать доброе дело, исполнив мечту ребенка.\nБлаготворительная акция «Рождество приходит к каждому» продлится по 8 января, пинчане смогут помочь 75 воспитанникам. Волонтеры храма совместно с представителями Пинского государственного аграрно-технического колледжа имени А. Е. Клещёва готовят для ребят Молотковичской вспомогательной школы-интерната театрализованное представление, во время которого вручат им подарки.",
-    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>В ожидании рождественских чудес</b><br/><br/>Участники волонтерского проекта при храме Рождества Пресвятой Богородицы (ул. Панковой, 6) призывают пинчан стать волшебниками и совершить маленькое чудо для воспитанников Молотковичской вспомогательной школы-интерната.<br/>Как рассказала руководитель волонтерского проекта «Под омофором Богородицы» Елена Михайлюк, в лавке храма Рождества Пресвятой Богородицы каждый желающий может взять себе письмо и сделать доброе дело, исполнив мечту ребенка.<br/>Благотворительная акция «Рождество приходит к каждому» продлится по 8 января, пинчане смогут помочь 75 воспитанникам. Волонтеры храма совместно с представителями Пинского государственного аграрно-технического колледжа имени А. Е. Клещёва готовят для ребят Молотковичской вспомогательной школы-интерната театрализованное представление, во время которого вручат им подарки.</div>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13420_0.webp",
-    "date": "01.12.2026",
-    "category": [
-      "БРСМ"
-    ],
-    "link": "https://t.me/pgatkk/13420",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13420_0.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13420_1.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13420_2.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13420_3.webp"
     ]
   }
 ]
