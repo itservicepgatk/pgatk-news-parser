@@ -1,5 +1,38 @@
 [
   {
+    "id": "13494",
+    "title": "🎉 Уже в эту пятницу — главное событие года!",
+    "summary": "11 декабря в 15:00 состоится торжественное мероприятие, посвящённое 80-летию нашего колледжа!\n\n80 лет истории, традиций, достижений и гордости!\nС нетерпением ждём встречи!",
+    "content_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')\"><b>🎉</b></i> Уже в эту пятницу — главное событие года!</b><br/><br/><b>11 декабря в 15:00</b> состоится торжественное мероприятие, посвящённое 80-летию нашего колледжа!<br/><br/>80 лет истории, традиций, достижений и гордости!<br/><b>С нетерпением ждём встречи!</b>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13494_0.webp",
+    "date": "08.12.2026",
+    "category": [
+      "Жизнь колледжа"
+    ],
+    "link": "https://t.me/pgatkk/13494",
+    "hasVideo": false,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13494_0.webp"
+    ]
+  },
+  {
+    "id": "13492",
+    "title": "🚭 Без дыма и иллюзий: выбираем здоровье!",
+    "summary": "В учебной группе 222С #ПГАТККЛЕЩЕВА прошло мероприятие по профилактике курения и вейпинга с просмотром фильма «На них подсадили миллионы».\n🎬 Просмотр стал поводом для разговора о зависимости, влиянии рекламы на выбор молодёжи и ответственном отношении к собственному здоровью.\n💬 Учащиеся обсудили, почему важно критически относиться к обещаниям производителей и уметь противостоять давлению сверстников. Отдельное внимание уделили осознанному отказу от сигарет и вейпов.\n🌿 Твой выбор сегодня — твоё здоровье завтра. Будь свободен от зависимости!",
+    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AAD.png')\"><b>🚭</b></i> <b>Без дыма и иллюзий: выбираем здоровье!</b><br/>В учебной группе <b>222С </b><a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\"><b>#ПГАТККЛЕЩЕВА</b></a> прошло мероприятие по профилактике курения и вейпинга с просмотром фильма <b>«На них подсадили миллионы»</b>.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EAC.png')\"><b>🎬</b></i> Просмотр стал поводом для разговора о зависимости, влиянии рекламы на выбор молодёжи и ответственном отношении к собственному здоровью.<br/><blockquote><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92AC.png')\"><b>💬</b></i> Учащиеся обсудили, почему важно критически относиться к обещаниям производителей и уметь противостоять давлению сверстников. Отдельное внимание уделили осознанному отказу от сигарет и вейпов.</blockquote><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8CBF.png')\"><b>🌿</b></i> <b>Твой выбор сегодня — твоё здоровье завтра. Будь свободен от зависимости!</b></div>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13492_0.webp",
+    "date": "08.12.2026",
+    "category": [
+      "Профилактика"
+    ],
+    "link": "https://t.me/pgatkk/13492",
+    "hasVideo": false,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13492_0.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13492_1.webp"
+    ]
+  },
+  {
     "id": "13487",
     "title": "⚖️ Урок ответственности: открытое судебное заседание в колледже",
     "summary": "Сегодня в #ПГАТККЛЕЩЕВА состоялось открытое судебное заседание, в ходе которого рассматривалось уголовное дело о краже.\n\nУчащиеся смогли увидеть, как проходит судебное разбирательство, и задуматься о последствиях противоправных поступков. В центре внимания — уважение к чужому имуществу и ответственность за собственные решения.\n\n📌 Знать закон и соблюдать его — важный выбор каждого. Такие встречи помогают повышать правовую грамотность молодёжи и предупреждать правонарушения.",
@@ -236,50 +269,6 @@
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13443_2.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13443_3.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13443_4.webp"
-    ]
-  },
-  {
-    "id": "13435",
-    "title": "🚭 «Курение — яд для здоровья»: выбираем осознанно",
-    "summary": "В учебной группе 231Б #ПГАТККЛЕЩЕВА 01 декабря прошло мероприятие «Курение — яд для здоровья» в рамках информационно-образовательных мероприятий ко Всемирному дню некурения и профилактики онкологических заболеваний.\n💬 В центре внимания — профилактика потребления табака, электронных сигарет и вейпов, ответственное отношение к собственному здоровью и осознанный отказ от курения.\n🤝 Особое внимание уделили умению противостоять негативному влиянию сверстников. Самостоятельно принимать решения и уверенно говорить «нет» — важные навыки, которые помогают беречь себя.\n💚 Здоровье заслуживает заботы каждый день. Сделай выбор в его пользу!",
-    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AAD.png')\"><b>🚭</b></i> <b>«Курение — яд для здоровья»: выбираем осознанно</b><br/><br/>В учебной группе <b>231Б </b><a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\"><b>#ПГАТККЛЕЩЕВА</b></a> 01 декабря прошло мероприятие <b>«Курение — яд для здоровья»</b> в рамках информационно-образовательных мероприятий ко Всемирному дню некурения и профилактики онкологических заболеваний.<br/><blockquote><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92AC.png')\"><b>💬</b></i> В центре внимания — профилактика потребления табака, электронных сигарет и вейпов, ответственное отношение к собственному здоровью и осознанный отказ от курения.</blockquote><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA49D.png')\"><b>🤝</b></i> Особое внимание уделили умению противостоять негативному влиянию сверстников. Самостоятельно принимать решения и уверенно говорить «нет» — важные навыки, которые помогают беречь себя.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F929A.png')\"><b>💚</b></i> <b>Здоровье заслуживает заботы каждый день. Сделай выбор в его пользу!</b></div>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_0.webp",
-    "date": "01.12.2026",
-    "category": [
-      "Профилактика"
-    ],
-    "link": "https://t.me/pgatkk/13435",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_0.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_1.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_2.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_3.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_4.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_5.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_6.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13435_7.webp"
-    ]
-  },
-  {
-    "id": "13429",
-    "title": "🎗 О здоровье и ответственности — через кино и диалог",
-    "summary": "1 декабря учащиеся группы 123Б #ПГАТККЛЕЩЕВА совместно с куратором Маркевичем А. В. посетили кинотеатр «Победа», где прошёл кинолекторий, приуроченный ко Всемирному дню борьбы со СПИДом.\n👨‍⚕️ В рамках мероприятия состоялась встреча с врачом-эпидемиологом и священнослужителем Пинской епархии. Врач рассказал об истории изучения ВИЧ-инфекции и СПИДа, путях передачи ВИЧ, вопросах профилактики и лечения.\n📽 Программу дополнил просмотр документального фильма. Мероприятие привлекло внимание ребят к важности сохранения здоровья и ответственного отношения к своим решениям.\n🤝 Достоверная информация, осознанное поведение и поддержка людей, живущих с ВИЧ, важны для каждого из нас.",
-    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E97.png')\"><b>🎗</b></i> <b>О здоровье и ответственности — через кино и диалог</b><br/><br/><b>1 декабря учащиеся группы 123Б </b><a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\"><b>#ПГАТККЛЕЩЕВА</b></a><b> совместно с куратором Маркевичем А. В. посетили кинотеатр «Победа»</b>, где прошёл кинолекторий, приуроченный ко Всемирному дню борьбы со СПИДом.<br/><blockquote><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F91A8E2808DE29A95.png')\"><b>👨‍⚕️</b></i> В рамках мероприятия состоялась встреча с врачом-эпидемиологом и священнослужителем Пинской епархии. Врач рассказал об истории изучения ВИЧ-инфекции и СПИДа, путях передачи ВИЧ, вопросах профилактики и лечения.</blockquote><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93BD.png')\"><b>📽</b></i> Программу дополнил просмотр документального фильма. Мероприятие привлекло внимание ребят к важности сохранения здоровья и ответственного отношения к своим решениям.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA49D.png')\"><b>🤝</b></i> <b>Достоверная информация, осознанное поведение и поддержка людей, живущих с ВИЧ, важны для каждого из нас.</b></div>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13429_0.webp",
-    "date": "01.12.2026",
-    "category": [
-      "Жизнь колледжа"
-    ],
-    "link": "https://t.me/pgatkk/13429",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13429_0.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13429_1.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13429_2.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13429_3.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13429_4.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13429_5.webp"
     ]
   }
 ]
