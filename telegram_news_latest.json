@@ -1,5 +1,21 @@
 [
   {
+    "id": "13503",
+    "title": "С юбилеем, любимый колледж!❤️",
+    "summary": "С юбилеем, любимый колледж!❤️",
+    "content_html": "<b>С юбилеем, любимый колледж!<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i></b>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13503_0.webp",
+    "date": "11.12.2026",
+    "category": [
+      "Жизнь колледжа"
+    ],
+    "link": "https://t.me/pgatkk/13503",
+    "hasVideo": true,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13503_0.webp"
+    ]
+  },
+  {
     "id": "13502",
     "title": "🏀🏆 Наши баскетболисты — первые в Брестской области!",
     "summary": "Команда #ПГАТККЛЕЩЕВА завоевала I место в областных соревнованиях по баскетболу 3×3 среди учреждений образования, реализующих образовательные программы среднего специального образования!\n💪 Поздравляем ребят и их наставников с победой! За этим результатом — тренировки, командная поддержка и упорная борьба за каждый мяч.\n🔥 Гордимся нашей командой! Желаем новых побед и ярких матчей!",
@@ -239,28 +255,6 @@
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13465_3.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13465_4.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13465_5.webp"
-    ]
-  },
-  {
-    "id": "13459",
-    "title": "⚖️ Открытое судебное заседание: правовая грамотность и ответственность",
-    "summary": "В #ПГАТККЛЕЩЕВА 03 декабря состоялось открытое судебное заседание, в ходе которого рассматривалось уголовное дело о даче взятки.\nУчащиеся смогли познакомиться с порядком проведения судебного разбирательства и задуматься о последствиях противоправных поступков. Судья Мельник Ю. С. подробнее остановилась на вопросах ответственности за дачу взятки и важности соблюдения закона.\n🛡 В завершение встречи работник прокуратуры провела информационно-профилактическую беседу по вопросам кибербезопасности, уделив внимание защите личных данных и предупреждению интернет-мошенничества.\n📌 Такие встречи помогают молодёжи осознанно относиться к своим действиям, распознавать опасные ситуации и повышать правовую грамотность.",
-    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29A96.png')\"><b>⚖️</b></i> <b>Открытое судебное заседание: правовая грамотность и ответственность</b><br/><br/>В <a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\">#ПГАТККЛЕЩЕВА</a> 03 декабря состоялось открытое судебное заседание, в ходе которого рассматривалось уголовное дело о даче взятки.<br/>Учащиеся смогли познакомиться с порядком проведения судебного разбирательства и задуматься о последствиях противоправных поступков. Судья <b>Мельник Ю. С.</b> подробнее остановилась на вопросах ответственности за дачу взятки и важности соблюдения закона.<br/><blockquote><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BA1.png')\"><b>🛡</b></i> <b>В завершение встречи работник прокуратуры провела информационно-профилактическую беседу по вопросам кибербезопасности</b>, уделив внимание защите личных данных и предупреждению интернет-мошенничества.</blockquote><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i> Такие встречи помогают молодёжи осознанно относиться к своим действиям, распознавать опасные ситуации и повышать правовую грамотность.</div>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13459_0.webp",
-    "date": "03.12.2026",
-    "category": [
-      "Официально",
-      "Жизнь колледжа"
-    ],
-    "link": "https://t.me/pgatkk/13459",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13459_0.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13459_1.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13459_2.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13459_3.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13459_4.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13459_5.webp"
     ]
   }
 ]
