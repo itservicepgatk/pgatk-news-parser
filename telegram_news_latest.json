@@ -1,5 +1,26 @@
 [
   {
+    "id": "13514",
+    "title": "🔥 Мастер‑класс по импровизации прошёл ярко и энергично! 🔥",
+    "summary": "На площадке собрались самые активные студенты: учащиеся УО «Пинский аграрно‑технический колледж им. А. Е. Клещева» и Пинский колледж УО «Брестский государственный университет имени А. С. Пушкина». \n\nУчастниками мастер класса стали участники группы творческого развития «Перфоманс» нашего колледжа. Новые знакомства, новые эмоции и впечатления ребята возьмут на заметку и обязательно воспользуются в своей жизни.\n\nРебята не боялись выходить из зоны комфорта, пробовали новые приёмы и учились мгновенно реагировать на любые повороты — и у них отлично получалось! 🎉",
+    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i> <b>Мастер‑класс по импровизации прошёл ярко и энергично! </b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i><br/><br/>На площадке собрались самые активные студенты: <b><i>учащиеся УО «Пинский аграрно‑технический колледж им. А. Е. Клещева» и Пинский колледж УО «Брестский государственный университет имени А. С. Пушкина». </i></b><br/><br/>Участниками мастер класса стали участники группы творческого развития «Перфоманс» нашего колледжа. Новые знакомства, новые эмоции и впечатления ребята возьмут на заметку и обязательно воспользуются в своей жизни.<br/><br/>Ребята не боялись выходить из зоны комфорта, пробовали новые приёмы и учились мгновенно реагировать на любые повороты — и у них отлично получалось! <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')\"><b>🎉</b></i></div>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13514_0.webp",
+    "date": "14.12.2026",
+    "category": [
+      "Жизнь колледжа"
+    ],
+    "link": "https://t.me/pgatkk/13514",
+    "hasVideo": false,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13514_0.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13514_1.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13514_2.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13514_3.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13514_4.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13514_5.webp"
+    ]
+  },
+  {
     "id": "13511",
     "title": "🎉 Большой фоторепортаж, посвящённый 80-летию #ПГАТККЛЕЩЕВА, доступен к просмотру!",
     "summary": "📸Смотреть\n\nБлагодарим за работу и замечательные фотографии @melnikku",
@@ -231,22 +252,6 @@
     "hasVideo": false,
     "images": [
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13475_0.webp"
-    ]
-  },
-  {
-    "id": "13474",
-    "title": "🎉 С Днём рождения, Первый регион!",
-    "summary": "Сегодня Брестской области — 87 лет! Гордимся богатой историей, красотой родного края и людьми, которые своим трудом создают его будущее.\n❤️ Желаем нашей области процветания, а каждому жителю — мира, благополучия и новых достижений!\n\nС любовью к Брестчине — #ПГАТККЛЕЩЕВА",
-    "content_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')\"><b>🎉</b></i> <b>С Днём рождения, Первый регион!</b><br/><br/>Сегодня Брестской области — <b>87 лет!</b> Гордимся богатой историей, красотой родного края и людьми, которые своим трудом создают его будущее.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i> Желаем нашей области процветания, а каждому жителю — мира, благополучия и новых достижений!<br/><br/><b>С любовью к Брестчине — </b><a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\"><b>#ПГАТККЛЕЩЕВА</b></a>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13474_0.webp",
-    "date": "04.12.2026",
-    "category": [
-      "Достижения"
-    ],
-    "link": "https://t.me/pgatkk/13474",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13474_0.webp"
     ]
   }
 ]
