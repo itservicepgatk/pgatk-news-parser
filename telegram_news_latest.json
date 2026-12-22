@@ -1,5 +1,44 @@
 [
   {
+    "id": "13565",
+    "title": "ВИДЕОФАКТ. Торжественное чествование участников юбилейного концерта колледжа.",
+    "summary": "ВИДЕОФАКТ. Торжественное чествование участников юбилейного концерта колледжа.",
+    "content_html": "<b>ВИДЕОФАКТ. Торжественное чествование участников юбилейного концерта колледжа.</b>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13565_0.webp",
+    "date": "22.12.2026",
+    "category": [
+      "Жизнь колледжа"
+    ],
+    "link": "https://t.me/pgatkk/13565",
+    "hasVideo": true,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13565_0.webp"
+    ]
+  },
+  {
+    "id": "13557",
+    "title": "Торжественное чествование участников юбилейного концерта колледжа",
+    "summary": "Сегодня в нашем колледже состоялось яркое и душевное событие — чествование участников торжественной программы, посвящённой 80-летию со дня основания учебного заведения. \n\nГостей праздника ожидала насыщенная программа: весёлые викторины, танцы-повторяшки и конечно, любимое многими караоке, дарившее радость и ностальгию в каждом исполнении. \n\nОт всей души благодарим ребят, которые с радостью и вдохновением создавали этот праздник — ваши энергия и творчество сделали этот день незабываемым. \n\nПусть впереди будет много новых ярких событий и достижений, а наш колледж продолжает радовать всех своим удивительным духом и традициями!",
+    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>Торжественное чествование участников юбилейного концерта колледжа</b><br/><br/>Сегодня в нашем колледже состоялось яркое и душевное событие — чествование участников торжественной программы, посвящённой 80-летию со дня основания учебного заведения. <br/><br/><blockquote>Гостей праздника ожидала насыщенная программа: весёлые викторины, танцы-повторяшки и конечно, любимое многими караоке, дарившее радость и ностальгию в каждом исполнении. </blockquote><br/><br/><b>От всей души благодарим ребят, которые с радостью и вдохновением создавали этот праздник — ваши энергия и творчество сделали этот день незабываемым.</b> <br/><br/><i>Пусть впереди будет много новых ярких событий и достижений, а наш колледж продолжает радовать всех своим удивительным духом и традициями!</i></div>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_0.webp",
+    "date": "22.12.2026",
+    "category": [
+      "Жизнь колледжа"
+    ],
+    "link": "https://t.me/pgatkk/13557",
+    "hasVideo": false,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_0.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_1.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_2.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_3.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_4.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_5.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_6.webp",
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13557_7.webp"
+    ]
+  },
+  {
     "id": "13549",
     "title": "❄️ Безопасная зима — общая ответственность!",
     "summary": "В общежитии #ПГАТККЛЕЩЕВА состоялся информационный диалог «Безопасная зима — общая ответственность!», посвящённый предупреждению опасных ситуаций в зимний период и во время новогодних праздников.\n💬 Ребята повторили правила безопасности в быту и на дороге, обсудили риски использования пиротехнических изделий. Особое внимание уделили поведению в поезде, в местах массового скопления людей, на водоёмах зимой и действиям при пожаре в здании.\n🎬 Просмотр видеоматериалов помог закрепить знания и обсудить, как действовать в различных ситуациях, чтобы сохранить жизнь и здоровье.\n\n🛡 Пусть зимние праздники запомнятся только радостными событиями! Берегите себя и будьте внимательны к окружающим.",
@@ -226,42 +265,6 @@
     "hasVideo": true,
     "images": [
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13503_0.webp"
-    ]
-  },
-  {
-    "id": "13502",
-    "title": "🏀🏆 Наши баскетболисты — первые в Брестской области!",
-    "summary": "Команда #ПГАТККЛЕЩЕВА завоевала I место в областных соревнованиях по баскетболу 3×3 среди учреждений образования, реализующих образовательные программы среднего специального образования!\n💪 Поздравляем ребят и их наставников с победой! За этим результатом — тренировки, командная поддержка и упорная борьба за каждый мяч.\n🔥 Гордимся нашей командой! Желаем новых побед и ярких матчей!",
-    "content_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8F80.png')\"><b>🏀</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8F86.png')\"><b>🏆</b></i> <b>Наши баскетболисты — первые в Брестской области!</b><br/><br/>Команда <a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\">#ПГАТККЛЕЩЕВА</a> завоевала <b>I место в областных соревнованиях по баскетболу 3×3</b> среди учреждений образования, реализующих образовательные программы среднего специального образования!<br/><blockquote><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92AA.png')\"><b>💪</b></i> Поздравляем ребят и их наставников с победой! За этим результатом — тренировки, командная поддержка и упорная борьба за каждый мяч.</blockquote><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i> <b>Гордимся нашей командой! Желаем новых побед и ярких матчей!</b>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13502_0.webp",
-    "date": "10.12.2026",
-    "category": [
-      "Достижения",
-      "Спорт"
-    ],
-    "link": "https://t.me/pgatkk/13502",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13502_0.webp"
-    ]
-  },
-  {
-    "id": "13498",
-    "title": "🚭 «Мы против курения»: выбираем здоровье и свободу!",
-    "summary": "В #ПГАТККЛЕЩЕВА состоялась тематическая встреча «Мы против курения», посвящённая профилактике вредных привычек и популяризации здорового образа жизни.\n💬 В формате открытого диалога ребята обсудили влияние табака и электронных систем курения на организм, формирование зависимости и рекламные уловки, которые делают курительные устройства привлекательными для молодёжи.\n✍️ Особый интерес вызвало интерактивное задание: напротив слова «НИКОТИН» на доске учащиеся записывали свои ассоциации. Ответы стали поводом поговорить о личном выборе и отношении к вредным привычкам.\n🧠 Закрепить знания помогла тематическая викторина: участники отвечали на вопросы и разбирали распространённые мифы о курении.\n🍬 Завершилась встреча сладким сюрпризом — каждый получил конфеты и заряд хорошего настроения.\n\n🌿 Береги себя, цени свою свободу и выбирай жизнь без зависимости!",
-    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AAD.png')\"><b>🚭</b></i> <b>«Мы против курения»: выбираем здоровье и свободу!</b><br/><br/>В <a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\">#ПГАТККЛЕЩЕВА</a> состоялась тематическая встреча <b>«Мы против курения»</b>, посвящённая профилактике вредных привычек и популяризации здорового образа жизни.<br/><blockquote><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92AC.png')\"><b>💬</b></i> В формате открытого диалога ребята обсудили влияние табака и электронных систем курения на организм, формирование зависимости и рекламные уловки, которые делают курительные устройства привлекательными для молодёжи.</blockquote><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C8D.png')\"><b>✍️</b></i> Особый интерес вызвало интерактивное задание: напротив слова <b>«НИКОТИН»</b> на доске учащиеся записывали свои ассоциации. Ответы стали поводом поговорить о личном выборе и отношении к вредным привычкам.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA7A0.png')\"><b>🧠</b></i> Закрепить знания помогла тематическая викторина: участники отвечали на вопросы и разбирали распространённые мифы о курении.<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8DAC.png')\"><b>🍬</b></i> Завершилась встреча сладким сюрпризом — каждый получил конфеты и заряд хорошего настроения.<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8CBF.png')\"><b>🌿</b></i> <b>Береги себя, цени свою свободу и выбирай жизнь без зависимости!</b></div>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13498_0.webp",
-    "date": "10.12.2026",
-    "category": [
-      "Профилактика"
-    ],
-    "link": "https://t.me/pgatkk/13498",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13498_0.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13498_1.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13498_2.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13498_3.webp"
     ]
   }
 ]
