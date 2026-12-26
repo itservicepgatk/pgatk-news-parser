@@ -1,5 +1,21 @@
 [
   {
+    "id": "13592",
+    "title": "🚗До Нового года — 6⃣дней!",
+    "summary": "▶️ Обратный отсчёт идёт — напоминаем, сколько осталось, чтобы вы не пропустили главный праздник года! 🎅\n\n 🎅 Факт дня:\n🎅 Новогодние игрушки – это не просто украшения. 🎅 В старину верили, что они отгоняют злых духов и приносят удачу 🎅\n\n🎅А ты уже нарядил ёлочку🎅",
+    "content_html": "<tg-emoji emoji-id=\"5420353563408741206\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9A97.png')\"><b>🚗</b></i></tg-emoji><b>До Нового года — </b><b><tg-emoji emoji-id=\"5321559677694134160\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/36E283A3.png')\"><b>6⃣</b></i></tg-emoji></b><b>дней! </b><br/><br/><tg-emoji emoji-id=\"5339056047313139163\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296B6.png')\"><b>▶️</b></i></tg-emoji> Обратный отсчёт идёт — напоминаем, сколько осталось, чтобы вы не пропустили главный праздник года! <tg-emoji emoji-id=\"5298656678688886211\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E85.png')\"><b>🎅</b></i></tg-emoji><br/><br/><blockquote> <tg-emoji emoji-id=\"5285184079245907722\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E85.png')\"><b>🎅</b></i></tg-emoji> Факт дня:<br/><tg-emoji emoji-id=\"5285362427762874001\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E85.png')\"><b>🎅</b></i></tg-emoji> <b>Новогодние игрушки – это не просто украшения.</b> <tg-emoji emoji-id=\"5287613102295119991\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E85.png')\"><b>🎅</b></i></tg-emoji> В старину верили, что они отгоняют злых духов и приносят удачу <tg-emoji emoji-id=\"5299016910480903422\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E85.png')\"><b>🎅</b></i></tg-emoji></blockquote><br/><br/><tg-emoji emoji-id=\"5285114573790154622\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E85.png')\"><b>🎅</b></i></tg-emoji><i>А ты уже нарядил ёлочку</i><tg-emoji emoji-id=\"5287743050825629521\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E85.png')\"><b>🎅</b></i></tg-emoji>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/fallback_education.webp",
+    "date": "26.12.2026",
+    "category": [
+      "Жизнь колледжа"
+    ],
+    "link": "https://t.me/pgatkk/13592",
+    "hasVideo": false,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/fallback_education.webp"
+    ]
+  },
+  {
     "id": "13591",
     "title": "🚫Мошенники снова взялись за новогодние открытки: праздничное поздравление может оставить вас без денег.",
     "summary": "Такая схема работает уже не первый год, но в преддверии праздников злоумышленники традиционно активизируются, рассылая в мессенджерах поздравления, анимации и красочные открытки.\n\nОпасность может скрываться не только в ссылке, но и в самом прикреплённом файле. \n\nОсобое внимание стоит обращать на его расширение — символы после точки в названии. Например, под видом открытки «С Новым годом.apk» мошенники могут прислать вредоносное приложение для Android.\n\nУстановка такого файла может привести к краже личных данных, паролей, доступов к мессенджерам и денег с банковских счетов.",
@@ -258,23 +274,6 @@
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13525_0.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13525_1.webp",
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13525_2.webp"
-    ]
-  },
-  {
-    "id": "13524",
-    "title": "80 лет профессиональной истории: Пинский аграрно-технический колледж имени Клещёва отметил юбилей.",
-    "summary": "Свою историю учреждение ведёт с 1946 года, когда в Пинске был создан гидромелиоративный техникум. \nЗа восемь десятилетий оно прошло путь становления и развития, сохранив главное предназначение – готовить квалифицированных специалистов для экономики региона и страны.",
-    "content_html": "<b>80 лет профессиональной истории: Пинский аграрно-технический колледж имени Клещёва отметил юбилей. </b><br/><br/>Свою историю учреждение ведёт с 1946 года, когда в Пинске был создан гидромелиоративный техникум. <br/>За восемь десятилетий оно прошло путь становления и развития, сохранив главное предназначение – готовить квалифицированных специалистов для экономики региона и страны.",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13524_0.webp",
-    "date": "17.12.2026",
-    "category": [
-      "ВПВ",
-      "Жизнь колледжа"
-    ],
-    "link": "https://t.me/pgatkk/13524",
-    "hasVideo": true,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13524_0.webp"
     ]
   }
 ]
