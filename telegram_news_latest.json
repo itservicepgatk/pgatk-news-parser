@@ -1,5 +1,21 @@
 [
   {
+    "id": "13654",
+    "title": "🎄 С наступающим, большая семья #ПГАТККЛЕЩЕВА!",
+    "summary": "Пусть 2027-й принесёт больше улыбок, тёплых встреч и счастливых моментов! ✨❤️",
+    "content_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E84.png')\"><b>🎄</b></i> С наступающим, большая семья </b><a href=\"https://t.me/pgatkk?q=%23%D0%9F%D0%93%D0%90%D0%A2%D0%9A%D0%9A%D0%9B%D0%95%D0%A9%D0%95%D0%92%D0%90\"><b>#ПГАТККЛЕЩЕВА</b></a><b>! <br/><br/>Пусть 2027-й принесёт больше улыбок, тёплых встреч и счастливых моментов! <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29CA8.png')\"><b>✨</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29DA4.png')\"><b>❤️</b></i></b>",
+    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13654_0.webp",
+    "date": "31.12.2026",
+    "category": [
+      "Жизнь колледжа"
+    ],
+    "link": "https://t.me/pgatkk/13654",
+    "hasVideo": true,
+    "images": [
+      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13654_0.webp"
+    ]
+  },
+  {
     "id": "13644",
     "title": "🎄✨ Новогоднее настроение — с самого утра!",
     "summary": "Сегодня в #ПГАТККЛЕЩЕВА учащихся и работников встречали Дед Мороз и Снегурочка! Добрые пожелания, улыбки и совместные фотографии у ёлки наполнили последний день уходящего года праздничным настроением.\nСпасибо нашим ребятам за этот приятный сюрприз, искренние поздравления и тепло! Именно из таких моментов складываются самые добрые воспоминания. ❤️\n\nПусть в наступающем 2027 году будет больше радостных встреч, хороших новостей и поводов улыбаться. С наступающим Новым годом! 🎅❄️",
@@ -257,30 +273,6 @@
     "hasVideo": false,
     "images": [
       "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/fallback_education.webp"
-    ]
-  },
-  {
-    "id": "13593",
-    "title": "Внеаудиторное мероприятия по защите проектов по визуализации строительных процессов",
-    "summary": "21 декабря в рамках недели цикловой комиссии преподаватель Мойсеянчик Д.А. провел внеаудиторное мероприятия по защите проектов по визуализации строительных процессов — студенты группы 351Б представили жюри и аудитории свои работы: схемы, анимации этапов строительного производства.\nШесть участников, шесть разных взглядов на профессию. Каждый доклад — не просто про картинку на слайде, а про умение читать чертёж, понимать технологию и доходчиво объяснить её другим. Жюри отметило не только точность визуализации, но и ответы на вопросы и уверенность у доски.\nПобедители определены, дипломы вручены — спасибо всем участникам за работу и азарт, а жюри и организаторам за честную и живую оценку. 🔨📐\nГордимся нашей сменой строителей — наука начинается с умения показать то, что ты умеешь!",
-    "content_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>Внеаудиторное мероприятия по защите проектов по визуализации строительных процессов</b><br/><br/>21 декабря в рамках недели цикловой комиссии преподаватель Мойсеянчик Д.А. провел внеаудиторное мероприятия по защите проектов по визуализации строительных процессов — студенты группы 351Б представили жюри и аудитории свои работы: схемы, анимации этапов строительного производства.<br/>Шесть участников, шесть разных взглядов на профессию. Каждый доклад — не просто про картинку на слайде, а про умение читать чертёж, понимать технологию и доходчиво объяснить её другим. Жюри отметило не только точность визуализации, но и ответы на вопросы и уверенность у доски.<br/><blockquote>Победители определены, дипломы вручены — спасибо всем участникам за работу и азарт, а жюри и организаторам за честную и живую оценку. <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A8.png')\"><b>🔨</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9390.png')\"><b>📐</b></i></blockquote><br/>Гордимся нашей сменой строителей — наука начинается с умения показать то, что ты умеешь!</div>",
-    "imageUrl": "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_0.webp",
-    "date": "27.12.2026",
-    "category": [
-      "Жизнь колледжа",
-      "Достижения"
-    ],
-    "link": "https://t.me/pgatkk/13593",
-    "hasVideo": false,
-    "images": [
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_0.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_1.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_2.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_3.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_4.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_5.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_6.webp",
-      "https://raw.githubusercontent.com/itservicepgatk/pgatk-news-parser/main/images/news/13593_7.webp"
     ]
   }
 ]
